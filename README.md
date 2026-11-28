@@ -121,3 +121,7 @@ This project is based on MYNAH, originally created and published by Percona Lab.
 The original project is licensed under the MIT License.
 This version includes independent modifications, improvements, and additional functionality.
 The original copyright notice and MIT License are retained. All original work remains attributed to its respective author(s).
+
+Authors:
+- Claude (Anthropic) – AI-assisted code generation and development
+- dimitar2 – Project direction, review, and integration
