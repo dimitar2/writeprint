@@ -1,0 +1,17 @@
+{
+  "name": "writeprint",
+  "owner": {
+    "name": "dimitar2"
+  },
+  "metadata": {
+    "description": "Writeprint: clone your own writing voice into a personal skill, verified with blind tests."
+  },
+  "plugins": [
+    {
+      "name": "writeprint",
+      "source": "./",
+      "description": "Clone your own writing voice from your past texts into a personal style skill, verified with blind tests.",
+      "version": "0.1.0"
+    }
+  ]
+}

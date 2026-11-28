@@ -1,0 +1,10 @@
+{
+  "name": "writeprint",
+  "version": "0.1.0",
+  "description": "Clone your own writing voice from your past texts (Jira, Slack, email or any export) into a personal style skill, verified with blind tests.",
+  "author": {
+    "name": "dimitar2"
+  },
+  "license": "MIT",
+  "keywords": ["writing style", "voice", "stylometry", "jira", "slack", "email", "personal skill"]
+}

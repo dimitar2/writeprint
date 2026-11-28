@@ -1,0 +1,4 @@
+# Optional but recommended. The scripts run without them, with simpler word matching.
+lemminflect>=0.2.3      # English word forms (lemmas and inflections)
+simplemma>=1.0          # lemmas for other languages
+# extract-msg>=0.48     # only for Outlook .msg files
